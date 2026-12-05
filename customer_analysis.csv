@@ -1,0 +1,13 @@
+CustomerID,Age,Gender,City,PurchaseAmount,ProductCategory,AgeGroup
+101,22,Female,Mumbai,2500,Electronics,18-25
+102,25,Male,Pune,1500,Clothing,18-25
+103,35,Female,Mumbai,5000,Electronics,26-35
+104,28,Male,Nashik,2000,Clothing,26-35
+105,45,Female,Pune,7000,Furniture,36-50
+106,32,Male,Mumbai,3500,Electronics,26-35
+107,24,Female,Nashik,1800,Clothing,18-25
+108,40,Male,Pune,6000,Furniture,36-50
+109,29,Female,Mumbai,4200,Electronics,26-35
+110,50,Male,Nashik,8000,Furniture,36-50
+111,27,Female,Pune,3000,Clothing,26-35
+112,38,Male,Mumbai,5500,Electronics,36-50
